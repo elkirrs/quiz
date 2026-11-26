@@ -1169,6 +1169,13 @@ export const phrasePopularVerb = [
     example: "Put back your bag and sit here.",
   },
   {
+    en: "put down",
+    ru: "класть, записывать, критиковать",
+    part_of_speech: "v",
+    pronunciation: "",
+    example: "He put down the book and went to bed.",
+  },
+  {
     en: "put forward",
     ru: "выдвигать (идею)",
     part_of_speech: "v",
