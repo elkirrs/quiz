@@ -430,7 +430,7 @@ export const words = [
     example: "A dexterous pianist can play difficult passages smoothly.",
   },
   {
-    en: "commoisseurship",
+    en: "connoisseurship",
     ru: "знаток, ценитель",
     part_of_speech: "n",
     pronunciation: "ˌkɒnəˈsɜːʃɪp",
