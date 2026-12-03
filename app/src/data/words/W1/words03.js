@@ -423,7 +423,7 @@ export const words = [
     example: "We are bound by the rules of the competition.",
   },
   {
-    en: "dextorous",
+    en: "dexterous",
     ru: "ловкий, искусный",
     part_of_speech: "adj",
     pronunciation: "ˈdekstərəs",
@@ -455,6 +455,7 @@ export const words = [
     ru: "отвлекать, отклонять",
     part_of_speech: "v",
     pronunciation: "daɪˈvɜːt",
-    example: "They built a temporary road to divert traffic away from the work.",
+    example:
+      "They built a temporary road to divert traffic away from the work.",
   },
 ];
